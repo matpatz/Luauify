@@ -1,0 +1,11 @@
+{
+  "name": "Luauify",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "Luauify": {
+        "$path": "src"
+      }
+    }
+  }
+}

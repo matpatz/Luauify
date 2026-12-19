@@ -1,0 +1,1382 @@
+<roblox version="4">
+  <Item class="Folder" referent="0">
+    <Properties>
+      <string name="Name">Components</string>
+    </Properties>
+    <Item class="ScrollingFrame" referent="1">
+      <Properties>
+        <string name="Name">TabFrame</string>
+        <token name="AutomaticCanvasSize">2</token>
+        <Color3 name="BackgroundColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <float name="BackgroundTransparency">1</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <int name="BorderSizePixel">0</int>
+        <UDim2 name="CanvasSize">
+          <XS>0</XS>
+          <XO>0</XO>
+          <YS>0</YS>
+          <YO>0</YO>
+        </UDim2>
+        <int name="ScrollBarThickness">0</int>
+        <token name="ScrollingDirection">2</token>
+        <bool name="Selectable">false</bool>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>1</YS>
+          <YO>0</YO>
+        </UDim2>
+        <bool name="Visible">false</bool>
+      </Properties>
+      <Item class="UIListLayout" referent="2">
+        <Properties>
+          <string name="Name">UIListLayout</string>
+          <UDim name="Padding">
+            <S>0</S>
+            <O>5</O>
+          </UDim>
+          <token name="SortOrder">2</token>
+        </Properties>
+      </Item>
+      <Item class="UISizeConstraint" referent="3">
+        <Properties>
+          <string name="Name">UISizeConstraint</string>
+        </Properties>
+      </Item>
+      <Item class="UIPadding" referent="4">
+        <Properties>
+          <string name="Name">Padding</string>
+          <UDim name="PaddingLeft">
+            <S>0</S>
+            <O>1</O>
+          </UDim>
+          <UDim name="PaddingRight">
+            <S>0</S>
+            <O>1</O>
+          </UDim>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Frame" referent="5">
+      <Properties>
+        <string name="Name">InputFrame</string>
+        <Color3 name="BackgroundColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <float name="BackgroundTransparency">1</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <int name="BorderSizePixel">0</int>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>0</YS>
+          <YO>25</YO>
+        </UDim2>
+      </Properties>
+      <Item class="TextLabel" referent="6">
+        <Properties>
+          <string name="Name">Title</string>
+          <token name="AutomaticSize">1</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <Font name="FontFace">
+            <Family>
+              <url>rbxassetid://12187365364</url>
+            </Family>
+            <Weight>500</Weight>
+            <Style>Normal</Style>
+          </Font>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>15</YO>
+          </UDim2>
+          <string name="Text">Output Location</string>
+          <Color3 name="TextColor3">
+            <R>0.88235295</R>
+            <G>0.88235295</G>
+            <B>0.88235295</B>
+          </Color3>
+          <float name="TextSize">15</float>
+          <float name="TextTransparency">0.5</float>
+        </Properties>
+      </Item>
+      <Item class="UIListLayout" referent="7">
+        <Properties>
+          <string name="Name">UIListLayout</string>
+          <token name="FillDirection">0</token>
+          <token name="HorizontalFlex">3</token>
+          <token name="SortOrder">2</token>
+          <token name="VerticalAlignment">0</token>
+        </Properties>
+      </Item>
+      <Item class="Frame" referent="8">
+        <Properties>
+          <string name="Name">Content</string>
+          <bool name="Active">true</bool>
+          <token name="AutomaticSize">1</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.039215688</R>
+            <G>0.039215688</G>
+            <B>0.039215688</B>
+          </Color3>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <bool name="Selectable">true</bool>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>20</XO>
+            <YS>0</YS>
+            <YO>25</YO>
+          </UDim2>
+        </Properties>
+        <Item class="TextBox" referent="9">
+          <Properties>
+            <string name="Name">Input</string>
+            <token name="AutomaticSize">1</token>
+            <Color3 name="BackgroundColor3">
+              <R>0.039215688</R>
+              <G>0.039215688</G>
+              <B>0.039215688</B>
+            </Color3>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClearTextOnFocus">false</bool>
+            <Font name="FontFace">
+              <Family>
+                <url>rbxassetid://12187365364</url>
+              </Family>
+              <Weight>500</Weight>
+              <Style>Normal</Style>
+            </Font>
+            <int name="LayoutOrder">1</int>
+            <Color3 name="PlaceholderColor3">
+              <R>0.18431373</R>
+              <G>0.18431373</G>
+              <B>0.18431373</B>
+            </Color3>
+            <string name="PlaceholderText">N/A</string>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>20</XO>
+              <YS>0</YS>
+              <YO>25</YO>
+            </UDim2>
+            <string name="Text">game.StarterGui</string>
+            <Color3 name="TextColor3">
+              <R>0.88235295</R>
+              <G>0.88235295</G>
+              <B>0.88235295</B>
+            </Color3>
+            <float name="TextSize">14</float>
+            <float name="TextTransparency">0.5</float>
+          </Properties>
+          <Item class="UICorner" referent="10">
+            <Properties>
+              <string name="Name">UICorner</string>
+              <UDim name="BottomLeftRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+              <UDim name="BottomRightRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+              <UDim name="TopLeftRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+              <UDim name="TopRightRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+            </Properties>
+          </Item>
+          <Item class="UIStroke" referent="11">
+            <Properties>
+              <string name="Name">UIStroke</string>
+              <token name="ApplyStrokeMode">1</token>
+              <token name="BorderStrokePosition">2</token>
+              <Color3 name="Color">
+                <R>0.18039216</R>
+                <G>0.18039216</G>
+                <B>0.18039216</B>
+              </Color3>
+              <float name="Thickness">1.2</float>
+            </Properties>
+          </Item>
+          <Item class="UIPadding" referent="12">
+            <Properties>
+              <string name="Name">UIPadding</string>
+              <UDim name="PaddingLeft">
+                <S>0</S>
+                <O>5</O>
+              </UDim>
+              <UDim name="PaddingRight">
+                <S>0</S>
+                <O>5</O>
+              </UDim>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="UIListLayout" referent="13">
+          <Properties>
+            <string name="Name">UIListLayout</string>
+            <token name="FillDirection">0</token>
+            <UDim name="Padding">
+              <S>0</S>
+              <O>5</O>
+            </UDim>
+            <token name="SortOrder">2</token>
+            <token name="VerticalAlignment">0</token>
+          </Properties>
+        </Item>
+        <Item class="ImageLabel" referent="14">
+          <Properties>
+            <string name="Name">ImageLabel</string>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <Content name="ImageContent">
+              <uri>rbxassetid://98795997584051</uri>
+            </Content>
+            <float name="ImageTransparency">0.5</float>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>15</XO>
+              <YS>0</YS>
+              <YO>15</YO>
+            </UDim2>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="Frame" referent="15">
+      <Properties>
+        <string name="Name">ListFrame</string>
+        <token name="AutomaticSize">2</token>
+        <Color3 name="BackgroundColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <float name="BackgroundTransparency">1</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <int name="BorderSizePixel">0</int>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>0</YS>
+          <YO>35</YO>
+        </UDim2>
+      </Properties>
+      <Item class="Frame" referent="16">
+        <Properties>
+          <string name="Name">TopContent</string>
+          <token name="AutomaticSize">2</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>0</YO>
+          </UDim2>
+        </Properties>
+        <Item class="UIListLayout" referent="17">
+          <Properties>
+            <string name="Name">UIListLayout</string>
+            <token name="FillDirection">0</token>
+            <token name="HorizontalFlex">3</token>
+            <token name="SortOrder">2</token>
+            <token name="VerticalAlignment">0</token>
+          </Properties>
+        </Item>
+        <Item class="Frame" referent="18">
+          <Properties>
+            <string name="Name">ButtonHolder</string>
+            <bool name="Active">true</bool>
+            <token name="AutomaticSize">1</token>
+            <Color3 name="BackgroundColor3">
+              <R>0.039215688</R>
+              <G>0.039215688</G>
+              <B>0.039215688</B>
+            </Color3>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <int name="LayoutOrder">1</int>
+            <bool name="Selectable">true</bool>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>25</XO>
+              <YS>0</YS>
+              <YO>25</YO>
+            </UDim2>
+          </Properties>
+          <Item class="UIListLayout" referent="19">
+            <Properties>
+              <string name="Name">UIListLayout</string>
+              <token name="FillDirection">0</token>
+              <token name="HorizontalAlignment">2</token>
+              <UDim name="Padding">
+                <S>0</S>
+                <O>5</O>
+              </UDim>
+              <token name="SortOrder">2</token>
+              <token name="VerticalAlignment">0</token>
+            </Properties>
+          </Item>
+          <Item class="ImageButton" referent="20">
+            <Properties>
+              <string name="Name">AddItem</string>
+              <Color3 name="BackgroundColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <float name="BackgroundTransparency">1</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <int name="BorderSizePixel">0</int>
+              <Content name="ImageContent">
+                <uri>rbxassetid://84305846535609</uri>
+              </Content>
+              <float name="ImageTransparency">0.5</float>
+              <UDim2 name="Size">
+                <XS>0</XS>
+                <XO>15</XO>
+                <YS>0</YS>
+                <YO>15</YO>
+              </UDim2>
+            </Properties>
+          </Item>
+          <Item class="ImageButton" referent="21">
+            <Properties>
+              <string name="Name">RemoveItem</string>
+              <Color3 name="BackgroundColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <float name="BackgroundTransparency">1</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <int name="BorderSizePixel">0</int>
+              <Content name="ImageContent">
+                <uri>rbxassetid://88559235317145</uri>
+              </Content>
+              <float name="ImageTransparency">0.5</float>
+              <int name="LayoutOrder">1</int>
+              <UDim2 name="Size">
+                <XS>0</XS>
+                <XO>15</XO>
+                <YS>0</YS>
+                <YO>15</YO>
+              </UDim2>
+              <bool name="Visible">false</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="TextLabel" referent="22">
+          <Properties>
+            <string name="Name">Title</string>
+            <token name="AutomaticSize">1</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <Font name="FontFace">
+              <Family>
+                <url>rbxassetid://12187365364</url>
+              </Family>
+              <Weight>500</Weight>
+              <Style>Normal</Style>
+            </Font>
+            <UDim2 name="Position">
+              <XS>-0.01718213</XS>
+              <XO>0</XO>
+              <YS>0</YS>
+              <YO>0</YO>
+            </UDim2>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>0</XO>
+              <YS>0</YS>
+              <YO>15</YO>
+            </UDim2>
+            <string name="Text">Custom Rules</string>
+            <Color3 name="TextColor3">
+              <R>0.88235295</R>
+              <G>0.88235295</G>
+              <B>0.88235295</B>
+            </Color3>
+            <float name="TextSize">15</float>
+            <float name="TextTransparency">0.5</float>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="UIListLayout" referent="23">
+        <Properties>
+          <string name="Name">UIListLayout</string>
+          <token name="SortOrder">2</token>
+        </Properties>
+      </Item>
+      <Item class="Frame" referent="24">
+        <Properties>
+          <string name="Name">ListContent</string>
+          <token name="AutomaticSize">2</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>35</YO>
+          </UDim2>
+        </Properties>
+        <Item class="UIListLayout" referent="25">
+          <Properties>
+            <string name="Name">UIListLayout</string>
+            <token name="HorizontalAlignment">0</token>
+            <token name="HorizontalFlex">1</token>
+            <UDim name="Padding">
+              <S>0</S>
+              <O>8</O>
+            </UDim>
+            <token name="SortOrder">2</token>
+            <token name="VerticalAlignment">0</token>
+          </Properties>
+        </Item>
+        <Item class="UICorner" referent="26">
+          <Properties>
+            <string name="Name">UICorner</string>
+            <UDim name="BottomLeftRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+            <UDim name="BottomRightRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+            <UDim name="TopLeftRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+            <UDim name="TopRightRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+          </Properties>
+        </Item>
+        <Item class="UIStroke" referent="27">
+          <Properties>
+            <string name="Name">UIStroke</string>
+            <token name="ApplyStrokeMode">1</token>
+            <token name="BorderStrokePosition">2</token>
+            <Color3 name="Color">
+              <R>0.18039216</R>
+              <G>0.18039216</G>
+              <B>0.18039216</B>
+            </Color3>
+            <float name="Thickness">1.2</float>
+          </Properties>
+        </Item>
+        <Item class="Frame" referent="28">
+          <Properties>
+            <string name="Name">Item</string>
+            <bool name="Active">true</bool>
+            <Color3 name="BackgroundColor3">
+              <R>0.039215688</R>
+              <G>0.039215688</G>
+              <B>0.039215688</B>
+            </Color3>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <bool name="Selectable">true</bool>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>0</XO>
+              <YS>0</YS>
+              <YO>25</YO>
+            </UDim2>
+            <bool name="Visible">false</bool>
+          </Properties>
+          <Item class="TextBox" referent="29">
+            <Properties>
+              <string name="Name">LeftInput</string>
+              <token name="AutomaticSize">1</token>
+              <Color3 name="BackgroundColor3">
+                <R>0.101960786</R>
+                <G>0.101960786</G>
+                <B>0.101960786</B>
+              </Color3>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <int name="BorderSizePixel">0</int>
+              <bool name="ClearTextOnFocus">false</bool>
+              <Font name="FontFace">
+                <Family>
+                  <url>rbxassetid://12187365364</url>
+                </Family>
+                <Weight>500</Weight>
+                <Style>Normal</Style>
+              </Font>
+              <int name="LayoutOrder">1</int>
+              <Color3 name="PlaceholderColor3">
+                <R>0.18823531</R>
+                <G>0.18823531</G>
+                <B>0.18823531</B>
+              </Color3>
+              <string name="PlaceholderText">N/A</string>
+              <UDim2 name="Size">
+                <XS>0</XS>
+                <XO>0</XO>
+                <YS>0</YS>
+                <YO>25</YO>
+              </UDim2>
+              <string name="Text">BackgroundColor3</string>
+              <Color3 name="TextColor3">
+                <R>0.88235295</R>
+                <G>0.88235295</G>
+                <B>0.88235295</B>
+              </Color3>
+              <float name="TextSize">14</float>
+              <float name="TextTransparency">0.5</float>
+              <token name="TextTruncate">2</token>
+            </Properties>
+            <Item class="UICorner" referent="30">
+              <Properties>
+                <string name="Name">UICorner</string>
+                <UDim name="BottomLeftRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+                <UDim name="BottomRightRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+                <UDim name="TopLeftRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+                <UDim name="TopRightRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+              </Properties>
+            </Item>
+            <Item class="UIStroke" referent="31">
+              <Properties>
+                <string name="Name">UIStroke</string>
+                <token name="ApplyStrokeMode">1</token>
+                <Color3 name="Color">
+                  <R>0.18039216</R>
+                  <G>0.18039216</G>
+                  <B>0.18039216</B>
+                </Color3>
+                <float name="Thickness">1.2</float>
+              </Properties>
+            </Item>
+            <Item class="UIPadding" referent="32">
+              <Properties>
+                <string name="Name">UIPadding</string>
+                <UDim name="PaddingLeft">
+                  <S>0</S>
+                  <O>5</O>
+                </UDim>
+                <UDim name="PaddingRight">
+                  <S>0</S>
+                  <O>5</O>
+                </UDim>
+              </Properties>
+            </Item>
+          </Item>
+          <Item class="UIListLayout" referent="33">
+            <Properties>
+              <string name="Name">UIListLayout</string>
+              <token name="FillDirection">0</token>
+              <token name="HorizontalAlignment">0</token>
+              <token name="HorizontalFlex">1</token>
+              <UDim name="Padding">
+                <S>0</S>
+                <O>10</O>
+              </UDim>
+              <token name="SortOrder">2</token>
+              <token name="VerticalAlignment">0</token>
+            </Properties>
+          </Item>
+          <Item class="TextBox" referent="34">
+            <Properties>
+              <string name="Name">RightInput</string>
+              <token name="AutomaticSize">1</token>
+              <Color3 name="BackgroundColor3">
+                <R>0.101960786</R>
+                <G>0.101960786</G>
+                <B>0.101960786</B>
+              </Color3>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <int name="BorderSizePixel">0</int>
+              <bool name="ClearTextOnFocus">false</bool>
+              <Font name="FontFace">
+                <Family>
+                  <url>rbxassetid://12187365364</url>
+                </Family>
+                <Weight>500</Weight>
+                <Style>Normal</Style>
+              </Font>
+              <int name="LayoutOrder">3</int>
+              <Color3 name="PlaceholderColor3">
+                <R>0.18823531</R>
+                <G>0.18823531</G>
+                <B>0.18823531</B>
+              </Color3>
+              <string name="PlaceholderText">N/A</string>
+              <UDim2 name="Position">
+                <XS>0.6962754</XS>
+                <XO>0</XO>
+                <YS>0.2</YS>
+                <YO>0</YO>
+              </UDim2>
+              <UDim2 name="Size">
+                <XS>0</XS>
+                <XO>0</XO>
+                <YS>0</YS>
+                <YO>25</YO>
+              </UDim2>
+              <string name="Text">Library.Theme.Primary</string>
+              <Color3 name="TextColor3">
+                <R>0.88235295</R>
+                <G>0.88235295</G>
+                <B>0.88235295</B>
+              </Color3>
+              <float name="TextSize">14</float>
+              <float name="TextTransparency">0.5</float>
+              <token name="TextTruncate">2</token>
+            </Properties>
+            <Item class="UICorner" referent="35">
+              <Properties>
+                <string name="Name">UICorner</string>
+                <UDim name="BottomLeftRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+                <UDim name="BottomRightRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+                <UDim name="TopLeftRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+                <UDim name="TopRightRadius">
+                  <S>0</S>
+                  <O>3</O>
+                </UDim>
+              </Properties>
+            </Item>
+            <Item class="UIStroke" referent="36">
+              <Properties>
+                <string name="Name">UIStroke</string>
+                <token name="ApplyStrokeMode">1</token>
+                <Color3 name="Color">
+                  <R>0.18039216</R>
+                  <G>0.18039216</G>
+                  <B>0.18039216</B>
+                </Color3>
+                <float name="Thickness">1.2</float>
+              </Properties>
+            </Item>
+            <Item class="UIPadding" referent="37">
+              <Properties>
+                <string name="Name">UIPadding</string>
+                <UDim name="PaddingLeft">
+                  <S>0</S>
+                  <O>5</O>
+                </UDim>
+                <UDim name="PaddingRight">
+                  <S>0</S>
+                  <O>5</O>
+                </UDim>
+              </Properties>
+            </Item>
+          </Item>
+          <Item class="ImageButton" referent="38">
+            <Properties>
+              <string name="Name">MiddleIcon</string>
+              <bool name="Active">false</bool>
+              <bool name="AutoButtonColor">false</bool>
+              <Color3 name="BackgroundColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <float name="BackgroundTransparency">1</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <int name="BorderSizePixel">0</int>
+              <Content name="ImageContent">
+                <uri>rbxassetid://88898276202635</uri>
+              </Content>
+              <float name="ImageTransparency">0.4</float>
+              <int name="LayoutOrder">2</int>
+              <bool name="Selectable">false</bool>
+              <UDim2 name="Size">
+                <XS>0</XS>
+                <XO>15</XO>
+                <YS>0</YS>
+                <YO>15</YO>
+              </UDim2>
+            </Properties>
+            <Item class="UISizeConstraint" referent="39">
+              <Properties>
+                <string name="Name">UISizeConstraint</string>
+                <Vector2 name="MaxSize">
+                  <X>15</X>
+                  <Y>15</Y>
+                </Vector2>
+                <Vector2 name="MinSize">
+                  <X>15</X>
+                  <Y>15</Y>
+                </Vector2>
+              </Properties>
+            </Item>
+          </Item>
+        </Item>
+        <Item class="UIPadding" referent="40">
+          <Properties>
+            <string name="Name">Padding</string>
+            <UDim name="PaddingBottom">
+              <S>0</S>
+              <O>8</O>
+            </UDim>
+            <UDim name="PaddingLeft">
+              <S>0</S>
+              <O>8</O>
+            </UDim>
+            <UDim name="PaddingRight">
+              <S>0</S>
+              <O>8</O>
+            </UDim>
+            <UDim name="PaddingTop">
+              <S>0</S>
+              <O>8</O>
+            </UDim>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="Frame" referent="41">
+      <Properties>
+        <string name="Name">CheckboxFrame</string>
+        <Color3 name="BackgroundColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <float name="BackgroundTransparency">1</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <int name="BorderSizePixel">0</int>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>0</YS>
+          <YO>25</YO>
+        </UDim2>
+      </Properties>
+      <Item class="TextLabel" referent="42">
+        <Properties>
+          <string name="Name">Title</string>
+          <token name="AutomaticSize">1</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <Font name="FontFace">
+            <Family>
+              <url>rbxassetid://12187365364</url>
+            </Family>
+            <Weight>500</Weight>
+            <Style>Normal</Style>
+          </Font>
+          <UDim2 name="Position">
+            <XS>-0.01718213</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>0</YO>
+          </UDim2>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>15</YO>
+          </UDim2>
+          <string name="Text">Toggle</string>
+          <Color3 name="TextColor3">
+            <R>0.88235295</R>
+            <G>0.88235295</G>
+            <B>0.88235295</B>
+          </Color3>
+          <float name="TextSize">15</float>
+          <float name="TextTransparency">0.5</float>
+        </Properties>
+      </Item>
+      <Item class="UIListLayout" referent="43">
+        <Properties>
+          <string name="Name">UIListLayout</string>
+          <token name="FillDirection">0</token>
+          <token name="HorizontalFlex">3</token>
+          <token name="SortOrder">2</token>
+          <token name="VerticalAlignment">0</token>
+        </Properties>
+      </Item>
+      <Item class="Frame" referent="44">
+        <Properties>
+          <string name="Name">ButtonHolder</string>
+          <bool name="Active">true</bool>
+          <token name="AutomaticSize">1</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.039215688</R>
+            <G>0.039215688</G>
+            <B>0.039215688</B>
+          </Color3>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <bool name="Selectable">true</bool>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>25</XO>
+            <YS>0</YS>
+            <YO>25</YO>
+          </UDim2>
+        </Properties>
+        <Item class="TextButton" referent="45">
+          <Properties>
+            <string name="Name">Button</string>
+            <bool name="AutoButtonColor">false</bool>
+            <Color3 name="BackgroundColor3">
+              <R>0.88235295</R>
+              <G>0.88235295</G>
+              <B>0.88235295</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <Font name="FontFace">
+              <Family>
+                <url>rbxassetid://12187365364</url>
+              </Family>
+              <Weight>500</Weight>
+              <Style>Normal</Style>
+            </Font>
+            <int name="LayoutOrder">1</int>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>25</XO>
+              <YS>0</YS>
+              <YO>25</YO>
+            </UDim2>
+            <string name="Text"></string>
+            <Color3 name="TextColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <float name="TextSize">14</float>
+          </Properties>
+          <Item class="UICorner" referent="46">
+            <Properties>
+              <string name="Name">UICorner</string>
+              <UDim name="BottomLeftRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+              <UDim name="BottomRightRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+              <UDim name="TopLeftRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+              <UDim name="TopRightRadius">
+                <S>0</S>
+                <O>3</O>
+              </UDim>
+            </Properties>
+          </Item>
+          <Item class="UIStroke" referent="47">
+            <Properties>
+              <string name="Name">UIStroke</string>
+              <token name="ApplyStrokeMode">1</token>
+              <token name="BorderStrokePosition">2</token>
+              <Color3 name="Color">
+                <R>0.18039216</R>
+                <G>0.18039216</G>
+                <B>0.18039216</B>
+              </Color3>
+              <float name="Thickness">1.2</float>
+            </Properties>
+          </Item>
+          <Item class="ImageLabel" referent="48">
+            <Properties>
+              <string name="Name">InnerIcon</string>
+              <Color3 name="BackgroundColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <float name="BackgroundTransparency">1</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <int name="BorderSizePixel">0</int>
+              <Color3 name="ImageColor3">
+                <R>0.047058824</R>
+                <G>0.047058824</G>
+                <B>0.047058824</B>
+              </Color3>
+              <Content name="ImageContent">
+                <uri>rbxassetid://102440952415579</uri>
+              </Content>
+              <float name="ImageTransparency">1</float>
+              <UDim2 name="Size">
+                <XS>1</XS>
+                <XO>0</XO>
+                <YS>1</YS>
+                <YO>0</YO>
+              </UDim2>
+            </Properties>
+          </Item>
+          <Item class="UIPadding" referent="49">
+            <Properties>
+              <string name="Name">UIPadding</string>
+              <UDim name="PaddingBottom">
+                <S>0</S>
+                <O>1</O>
+              </UDim>
+              <UDim name="PaddingLeft">
+                <S>0</S>
+                <O>1</O>
+              </UDim>
+              <UDim name="PaddingRight">
+                <S>0</S>
+                <O>1</O>
+              </UDim>
+              <UDim name="PaddingTop">
+                <S>0</S>
+                <O>1</O>
+              </UDim>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="UIListLayout" referent="50">
+          <Properties>
+            <string name="Name">UIListLayout</string>
+            <token name="FillDirection">0</token>
+            <UDim name="Padding">
+              <S>0</S>
+              <O>5</O>
+            </UDim>
+            <token name="SortOrder">2</token>
+            <token name="VerticalAlignment">0</token>
+          </Properties>
+        </Item>
+        <Item class="ImageLabel" referent="51">
+          <Properties>
+            <string name="Name">SideIcon</string>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <Content name="ImageContent">
+              <uri>rbxassetid://109684568883640</uri>
+            </Content>
+            <float name="ImageTransparency">0.5</float>
+            <UDim2 name="Size">
+              <XS>0</XS>
+              <XO>15</XO>
+              <YS>0</YS>
+              <YO>15</YO>
+            </UDim2>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="TextButton" referent="52">
+      <Properties>
+        <string name="Name">TabButton</string>
+        <bool name="AutoButtonColor">false</bool>
+        <token name="AutomaticSize">3</token>
+        <Color3 name="BackgroundColor3">
+          <R>0.101960786</R>
+          <G>0.101960786</G>
+          <B>0.101960786</B>
+        </Color3>
+        <float name="BackgroundTransparency">1</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <int name="BorderSizePixel">0</int>
+        <Font name="FontFace">
+          <Family>
+            <url>rbxassetid://12187365364</url>
+          </Family>
+          <Weight>500</Weight>
+          <Style>Normal</Style>
+        </Font>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>1</YS>
+          <YO>0</YO>
+        </UDim2>
+        <string name="Text">Tab</string>
+        <Color3 name="TextColor3">
+          <R>0.88235295</R>
+          <G>0.88235295</G>
+          <B>0.88235295</B>
+        </Color3>
+        <float name="TextSize">15</float>
+        <float name="TextTransparency">0.5</float>
+      </Properties>
+      <Item class="UICorner" referent="53">
+        <Properties>
+          <string name="Name">UICorner</string>
+          <UDim name="BottomLeftRadius">
+            <S>0</S>
+            <O>3</O>
+          </UDim>
+          <UDim name="BottomRightRadius">
+            <S>0</S>
+            <O>3</O>
+          </UDim>
+          <UDim name="TopLeftRadius">
+            <S>0</S>
+            <O>3</O>
+          </UDim>
+          <UDim name="TopRightRadius">
+            <S>0</S>
+            <O>3</O>
+          </UDim>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Frame" referent="54">
+      <Properties>
+        <string name="Name">Changelog</string>
+        <token name="AutomaticSize">2</token>
+        <Color3 name="BackgroundColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <float name="BackgroundTransparency">1</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <int name="BorderSizePixel">0</int>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>0</YS>
+          <YO>0</YO>
+        </UDim2>
+      </Properties>
+      <Item class="TextLabel" referent="55">
+        <Properties>
+          <string name="Name">TextLabel</string>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <Font name="FontFace">
+            <Family>
+              <url>rbxassetid://12187365364</url>
+            </Family>
+            <Weight>500</Weight>
+            <Style>Normal</Style>
+          </Font>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>200</XO>
+            <YS>0</YS>
+            <YO>15</YO>
+          </UDim2>
+          <string name="Text">Changelog #1</string>
+          <Color3 name="TextColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="TextSize">14</float>
+          <token name="TextXAlignment">0</token>
+        </Properties>
+      </Item>
+      <Item class="Frame" referent="56">
+        <Properties>
+          <string name="Name">Frame</string>
+          <token name="AutomaticSize">2</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <int name="BorderSizePixel">0</int>
+          <UDim2 name="Position">
+            <XS>0</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>20</YO>
+          </UDim2>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>0</YO>
+          </UDim2>
+        </Properties>
+        <Item class="UICorner" referent="57">
+          <Properties>
+            <string name="Name">UICorner</string>
+            <UDim name="BottomLeftRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+            <UDim name="BottomRightRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+            <UDim name="TopLeftRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+            <UDim name="TopRightRadius">
+              <S>0</S>
+              <O>3</O>
+            </UDim>
+          </Properties>
+        </Item>
+        <Item class="UIStroke" referent="58">
+          <Properties>
+            <string name="Name">UIStroke</string>
+            <token name="ApplyStrokeMode">1</token>
+            <token name="BorderStrokePosition">2</token>
+            <Color3 name="Color">
+              <R>0.18039216</R>
+              <G>0.18039216</G>
+              <B>0.18039216</B>
+            </Color3>
+            <float name="Thickness">1.2</float>
+          </Properties>
+        </Item>
+        <Item class="TextLabel" referent="59">
+          <Properties>
+            <string name="Name">TextLabel</string>
+            <token name="AutomaticSize">2</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <int name="BorderSizePixel">0</int>
+            <Font name="FontFace">
+              <Family>
+                <url>rbxassetid://12187365364</url>
+              </Family>
+              <Weight>500</Weight>
+              <Style>Normal</Style>
+            </Font>
+            <UDim2 name="Size">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>0</YS>
+              <YO>0</YO>
+            </UDim2>
+            <string name="Text"><![CDATA[Label Label Label Label Label Label Label Label Label Label Label Label Label Label Label Label Label Label Label ]]></string>
+            <Color3 name="TextColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="TextSize">14</float>
+            <bool name="TextWrapped">true</bool>
+            <token name="TextXAlignment">0</token>
+          </Properties>
+        </Item>
+        <Item class="UIPadding" referent="60">
+          <Properties>
+            <string name="Name">Padding</string>
+            <UDim name="PaddingBottom">
+              <S>0</S>
+              <O>5</O>
+            </UDim>
+            <UDim name="PaddingLeft">
+              <S>0</S>
+              <O>5</O>
+            </UDim>
+            <UDim name="PaddingRight">
+              <S>0</S>
+              <O>5</O>
+            </UDim>
+            <UDim name="PaddingTop">
+              <S>0</S>
+              <O>5</O>
+            </UDim>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
