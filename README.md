@@ -1,10 +1,16 @@
 # Luauify
 
+<img src="assets/luauify-logo.webp" alt="Luauify logo" width="128" align="right">
+
 Luauify is a Roblox Studio plugin for converting between interface instances and Luau code. This repository is a continuation of the original Luauify by [@Tipol2122](https://create.roblox.com/store/asset/75681702263615/Luauify-Gui2Lua), adding lua2gui, documentation, and agent tooling.
 
 It contains the Luauify v1.2.4 source, the lua2gui input reference, and a skill for agents writing lua2gui input.
 
 Repository: [github.com/matpatz/Luauify](https://github.com/matpatz/Luauify)
+
+Creator Store: [Luauify v1.2.4](https://create.roblox.com/store/asset/84537930136367)
+
+Releases: [GitHub Releases](https://github.com/matpatz/Luauify/releases)
 
 ## Features
 
