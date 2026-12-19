@@ -136,7 +136,7 @@ The following globals are available: `Axes`, `CFrame`, `Color3`, `ColorSequence`
 
 ### Abbreviations
 
-Luauify can generate abbreviated output when Abbreviate Properties is enabled. lua2gui resolves the abbreviations in `src/Modules/Properties.luau`. For example, it accepts `RGB(255, 128, 0)` for `Color3.fromRGB(255, 128, 0)`, `UD2(0, 0, 0, 100)` for `UDim2.new(0, 0, 0, 100)`, `UFO(16, 16)` for `UDim2.fromOffset(16, 16)`, `UFS(1, 1)` for `UDim2.fromScale(1, 1)`, `UD(0, 8)` for `UDim.new(0, 8)`, `V2(0.5, 0)` for `Vector2.new(0.5, 0)`, `FN("rbxassetid://12187365364", FW.Medium, FS.Normal)` for `Font.new(...)`, and `FW.Medium` for `Enum.FontWeight.Medium`.
+Luauify can generate abbreviated output when Abbreviate Properties is enabled. lua2gui resolves the abbreviations in `Luauify/src/Modules/Properties.luau`. For example, it accepts `RGB(255, 128, 0)` for `Color3.fromRGB(255, 128, 0)`, `UD2(0, 0, 0, 100)` for `UDim2.new(0, 0, 0, 100)`, `UFO(16, 16)` for `UDim2.fromOffset(16, 16)`, `UFS(1, 1)` for `UDim2.fromScale(1, 1)`, `UD(0, 8)` for `UDim.new(0, 8)`, `V2(0.5, 0)` for `Vector2.new(0.5, 0)`, `FN("rbxassetid://12187365364", FW.Medium, FS.Normal)` for `Font.new(...)`, and `FW.Medium` for `Enum.FontWeight.Medium`.
 
 When writing new input for lua2gui, use the full names in the table above. Leave existing Luauify output abbreviations unchanged when pasting it back in.
 

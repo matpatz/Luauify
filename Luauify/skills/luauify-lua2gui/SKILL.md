@@ -11,7 +11,7 @@ lua2gui parses the script and creates instances with `Instance.new`. It does not
 
 Original Luauify by [@Tipol2122](https://create.roblox.com/store/asset/75681702263615/Luauify-Gui2Lua).
 
-Read `docs/lua2gui.md` in the [Luauify repository](https://github.com/matpatz/Luauify) when it is available. It is the source of truth for this format.
+Read `Luauify/docs/lua2gui.md` in the [Luauify repository](https://github.com/matpatz/Luauify) when it is available. It is the source of truth for this format.
 
 ## Output shape
 
