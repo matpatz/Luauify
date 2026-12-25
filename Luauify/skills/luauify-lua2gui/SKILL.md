@@ -53,13 +53,13 @@ The Function Name setting only changes what Luauify writes when it generates a s
 - Put every call after the call that creates its Parent.
 - Give each instance an explicit `Name` and only writable properties for its class.
 - Use only literal values, table constructors, enum paths, and the supported constructors below.
-- Use only line comments with `--`. Block comments and long bracket strings are not supported.
+- Line comments (`--`) and block comments (`--[[ ... ]]`, `--[==[ ... ]==]`) are both accepted and ignored. Long bracket strings (`[[ ... ]]`, `[==[ ... ]==]`) are supported as string values.
 - Use bare table keys: `Size = ...`, not `["Size"] = ...`.
 - Type annotations such as `:: Frame` are optional and ignored.
 
 ## Supported values
 
-- Numbers, booleans, quoted strings, and `nil`
+- Numbers (decimal, scientific, and hex such as `0xFF` or `-0x10`), booleans, quoted strings, long bracket strings, and `nil`
 - `Enum.EnumType.Item`, for example `Enum.AutomaticSize.Y`
 - `Color3.fromRGB(r, g, b)`
 - `UDim.new(scale, offset)`

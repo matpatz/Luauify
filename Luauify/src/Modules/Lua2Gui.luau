@@ -76,6 +76,52 @@ local function ReadString(Source: string, Start: number): (string, number)
 	error("Lua2Gui: unfinished string literal", 0)
 end
 
+-- Returns the number of "=" in a long bracket opened at Start ("["), or nil
+-- when the characters at Start are not the start of a long bracket ("[=*[").
+local function LongBracketLevel(Source: string, Start: number): number?
+	if string.sub(Source, Start, Start) ~= "[" then
+		return nil
+	end
+
+	local Equals = 0
+	local Cursor = Start + 1
+	while string.sub(Source, Cursor, Cursor) == "=" do
+		Equals += 1
+		Cursor += 1
+	end
+
+	if string.sub(Source, Cursor, Cursor) ~= "[" then
+		return nil
+	end
+
+	return Equals
+end
+
+local function ReadLongString(Source: string, Start: number): (string, number)
+	-- Start points at the opening "[" of a long bracket.
+	local Equals = assert(LongBracketLevel(Source, Start)) :: number
+	local Cursor = Start + 1 + Equals
+
+	local ContentStart = Cursor + 1
+	-- A newline immediately after the opening bracket is not part of the value.
+	if string.sub(Source, ContentStart, ContentStart) == "\r" then
+		ContentStart += 1
+		if string.sub(Source, ContentStart, ContentStart) == "\n" then
+			ContentStart += 1
+		end
+	elseif string.sub(Source, ContentStart, ContentStart) == "\n" then
+		ContentStart += 1
+	end
+
+	local Closing = "]" .. string.rep("=", Equals) .. "]"
+	local CloseIndex = string.find(Source, Closing, ContentStart, true)
+	if not CloseIndex then
+		error("Lua2Gui: unfinished long string", 0)
+	end
+
+	return string.sub(Source, ContentStart, CloseIndex - 1), CloseIndex + #Closing
+end
+
 local function Tokenize(Source: string)
 	local Tokens = {}
 	local Index = 1
@@ -87,8 +133,20 @@ local function Tokenize(Source: string)
 		if string.match(Char, "%s") then
 			Index += 1
 		elseif Char == "-" and string.sub(Source, Index + 1, Index + 1) == "-" then
-			local Newline = string.find(Source, "\n", Index + 2, true)
-			Index = Newline and Newline + 1 or Length + 1
+			if LongBracketLevel(Source, Index + 2) ~= nil then
+				--[[ block comment ]]
+				local _, NextIndex = ReadLongString(Source, Index + 2)
+				Index = NextIndex
+			else
+				-- line comment
+				local Newline = string.find(Source, "\n", Index + 2, true)
+				Index = Newline and Newline + 1 or Length + 1
+			end
+		elseif Char == "[" and LongBracketLevel(Source, Index) ~= nil then
+			--[[ long string ]]
+			local Value, NextIndex = ReadLongString(Source, Index)
+			table.insert(Tokens, { Kind = "string", Value = Value, Position = Index })
+			Index = NextIndex
 		elseif Char == "\"" or Char == "'" then
 			local Value, NextIndex = ReadString(Source, Index)
 			table.insert(Tokens, { Kind = "string", Value = Value, Position = Index })
@@ -102,6 +160,29 @@ local function Tokenize(Source: string)
 			if string.sub(Source, End, End) == "-" then
 				End += 1
 			end
+
+			-- Hexadecimal number (0x... / 0X...)
+			local Marker = string.sub(Source, End, End)
+			local AfterMarker = string.sub(Source, End + 1, End + 1)
+			if Marker == "0" and (AfterMarker == "x" or AfterMarker == "X") then
+				local HexStart = End + 2
+				End = HexStart
+				while End <= Length and string.match(string.sub(Source, End, End), "%x") do
+					End += 1
+				end
+				if End == HexStart then
+					error(`Lua2Gui: invalid number "{string.sub(Source, Index, End - 1)}"`, 0)
+				end
+				local HexText = string.sub(Source, Index, End - 1)
+				local HexNumber = tonumber(HexText)
+				if HexNumber == nil then
+					error(`Lua2Gui: invalid number "{HexText}"`, 0)
+				end
+				table.insert(Tokens, { Kind = "number", Value = HexNumber, Position = Index })
+				Index = End
+				continue
+			end
+
 			while End <= Length and string.match(string.sub(Source, End, End), "%d") do
 				End += 1
 			end

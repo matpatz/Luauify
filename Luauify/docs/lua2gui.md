@@ -81,8 +81,8 @@ The rules below describe what the parser accepts:
 - The first argument to a factory call must be a quoted class name. The optional second argument must be a table constructor.
 - Property keys in the table are bare identifiers, for example `Size = ...`. Bracket string keys such as `["Size"] = ...` are not accepted.
 - Commas and semicolons between table entries are accepted. Trailing commas are accepted.
-- String literals use single or double quotes. Long bracket strings are not supported.
-- Use line comments (`--`) only. Block comments and long bracket comments are not supported.
+- String literals use single or double quotes, or long brackets (`[[ ... ]]`, `[==[ ... ]==]`). A newline immediately after the opening long bracket is trimmed, as in Luau.
+- Line comments (`--`) and block comments (`--[[ ... ]]`, `--[==[ ... ]==]`) are both accepted and ignored.
 - Type annotations such as `:: Frame` are optional and ignored. They may appear after a factory call.
 - Only the expressions listed under Supported values are evaluated. Arithmetic, string concatenation, conditionals, loops, user-defined functions, `require`, events, and other runtime code are not executed.
 
@@ -92,9 +92,9 @@ Values are limited to literals, table constructors, field access, calls on the g
 
 ### Literals
 
-- Numbers: `42`, `-12.5`
+- Numbers: `42`, `-12.5`, `1e3`, and hex `0xFF`, `-0x10`
 - Booleans: `true`, `false`
-- Strings: `"Hello"`, `'Hello'`, with standard backslash escapes
+- Strings: `"Hello"`, `'Hello'`, with standard backslash escapes, and long bracket strings `[[Hello]]`, `[==[Hello]]`
 - `nil`
 
 ### Enums

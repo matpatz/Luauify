@@ -31,6 +31,24 @@ function Serialize.Init(pluginRef: Plugin)
 	end
 end
 
+function Serialize.Reset()
+	Serialize.Duplicates = {}
+	Serialize.Variables = {}
+	Serialize.Passed = {}
+end
+
+--@ Sanitizes an instance name into a valid Luau identifier.
+function Serialize.SanitizeName(Name: string): string
+	local Sanitized = Name:gsub("[^%w_]", "_")
+	if Sanitized == "" then
+		Sanitized = "_"
+	end
+	if string.match(Sanitized, "^%d") then
+		Sanitized = "_" .. Sanitized
+	end
+	return Sanitized
+end
+
 --@ functions
 function Serialize.Properties(instance: Instance): ({ [string]: any }, number)
 	local ReflectedProps = ReflectionService:GetPropertiesOfClass(instance.ClassName)
@@ -42,7 +60,7 @@ function Serialize.Properties(instance: Instance): ({ [string]: any }, number)
 		if
 			not (
 				Property.Serialized
-				and (Property.Permits.Read or Property.Permits.Write)
+				and Property.Permits.Read
 				and instance[Property.Name] ~= DefaultProps[Property.Name]
 			)
 		then
@@ -70,7 +88,7 @@ function Serialize.Parent(instance: Instance): string
 		return Serialize.Variables[instance.Parent]
 	end
 
-	return instance.Parent.Name:gsub(" ", "_")
+	return Serialize.SanitizeName(instance.Parent.Name)
 end
 
 function Serialize.Instance(instance: Instance): string
@@ -88,7 +106,7 @@ function Serialize.Instance(instance: Instance): string
 	local ChildrenN = #instance:GetChildren()
 	local Chunk = ADD_COMMENTS and `--// Name: "{instance.Name}", Class: {instance.ClassName}\n` or ""
 
-	local Variable = instance.Name:gsub(" ", "_")
+	local Variable = Serialize.SanitizeName(instance.Name)
 
 	Variable ..= (Serialize.Duplicates[instance.Name] and `_{Serialize.Duplicates[instance.Name]}` or "")
 	Serialize.Duplicates[instance.Name] = (Serialize.Duplicates[instance.Name] or 0) + 1
@@ -119,12 +137,73 @@ function Serialize.Instance(instance: Instance): string
 	local TYPES = REMOVE_TYPES and "" or ` :: {instance.ClassName}`
 	Chunk ..= (Amount > 0 and "})" or "") .. (ChildrenN > 0 and TYPES or "")
 	if Conversions.Get("abbreviateProperties") then
-		for Key, Val in next, Abbreviations do
-			Chunk = Chunk:gsub("%f[%w_]" .. Val .. "%f[^%w_]", Key)
-		end
+		Chunk = Serialize.Abbreviate(Chunk)
 	end
 	
 	return Chunk
+end
+
+--@ Applies the abbreviation replacements to a code segment only.
+local function ReplaceAbbreviations(Segment: string): string
+	for Key, Val in next, Abbreviations do
+		Segment = Segment:gsub("%f[%w_]" .. Val:gsub("%.", "%%.") .. "%f[^%w_]", Key)
+	end
+	return Segment
+end
+
+--@ Replaces whole-word occurrences of full expressions (e.g. "Color3.fromRGB")
+--@ with their abbreviations. Quoted strings and comments are passed through
+--@ untouched so property values like Text = "Color3.fromRGB" stay intact.
+function Serialize.Abbreviate(Chunk: string): string
+	local Result = {}
+	local Segment = {}
+	local Index = 1
+	local Length = #Chunk
+
+	local function Flush()
+		if #Segment > 0 then
+			table.insert(Result, ReplaceAbbreviations(table.concat(Segment)))
+			Segment = {}
+		end
+	end
+
+	while Index <= Length do
+		local Char = string.sub(Chunk, Index, Index)
+
+		if Char == "-" and string.sub(Chunk, Index + 1, Index + 1) == "-" then
+			Flush()
+			local Newline = string.find(Chunk, "\n", Index, true)
+			if not Newline then
+				table.insert(Result, string.sub(Chunk, Index))
+				break
+			end
+			table.insert(Result, string.sub(Chunk, Index, Newline))
+			Index = Newline + 1
+		elseif Char == "\"" or Char == "'" then
+			Flush()
+			local End = Index + 1
+			while End <= Length do
+				local Current = string.sub(Chunk, End, End)
+				if Current == "\\" then
+					End += 2
+				elseif Current == Char then
+					End += 1
+					break
+				else
+					End += 1
+				end
+			end
+			table.insert(Result, string.sub(Chunk, Index, End - 1))
+			Index = End
+		else
+			table.insert(Segment, Char)
+			Index += 1
+		end
+	end
+
+	Flush()
+
+	return table.concat(Result)
 end
 
 function Serialize.Tree(instance: Instance): string

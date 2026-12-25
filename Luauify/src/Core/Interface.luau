@@ -334,11 +334,19 @@ local NS = NumberSequence.new
 ]]
 			end
 
-			Output.Source = Header .. Serializer.Tree(Target)
-			Serializer.Duplicates = {}
-			Serializer.Variables = {}
-			Serializer.Passed = {}
+			local Success, Result = pcall(function()
+				return Header .. Serializer.Tree(Target)
+			end)
 
+			Serializer.Reset()
+
+			if not Success then
+				Output:Destroy()
+				warn(`Luauify: {Result}`)
+				return
+			end
+
+			Output.Source = Result
 			Plugin:OpenScript(Output)
 		end)
 		
@@ -440,11 +448,19 @@ local NS = NumberSequence.new
 ]]
 			end
 
-			Output.Source = Header .. Serializer.Instance(Target)
-			Serializer.Duplicates = {}
-			Serializer.Variables = {}
-			Serializer.Passed = {}
+			local Success, Result = pcall(function()
+				return Header .. Serializer.Instance(Target)
+			end)
 
+			Serializer.Reset()
+
+			if not Success then
+				Output:Destroy()
+				warn(`Luauify: {Result}`)
+				return
+			end
+
+			Output.Source = Result
 			Plugin:OpenScript(Output)
 		end)
 		
